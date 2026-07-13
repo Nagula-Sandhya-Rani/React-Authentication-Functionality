@@ -1,0 +1,13 @@
+.logout {
+  font-family: 'Roboto';
+  font-size: 10px;
+
+  cursor: pointer;
+  outline: none;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-left: 30px;
+}

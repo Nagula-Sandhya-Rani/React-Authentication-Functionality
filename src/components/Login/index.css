@@ -1,0 +1,18 @@
+.heading {
+  text-align: center;
+  margin-left: 30px;
+  font-family: 'Roboto';
+}
+
+.login {
+  font-family: 'Roboto';
+  font-size: 10px;
+
+  cursor: pointer;
+  outline: none;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+}

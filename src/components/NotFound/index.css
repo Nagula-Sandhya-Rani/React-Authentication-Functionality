@@ -1,0 +1,9 @@
+.not-found-container {
+  display: flex;
+
+  justify-content: center;
+}
+
+.heading {
+  font-family: 'Roboto';
+}
